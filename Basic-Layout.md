@@ -12,7 +12,7 @@ De 9 layouts worden op de volgende manieren opgelost:
 8. 3 columns en 2 rows
 9. 2 columns en 3 rows
 
-Tot slot ben ik begonnen bij basic layout 1 om een makkelijke start te hebben. Ik heb de repository van [the-client-layout-in-css](https://github.com/rosahoffer/the-client-layout-in-css) geforked en heb alle stappen van de development lifecycle doornomen. 
+Tot slot ben ik begonnen bij basic layout 1 om een makkelijke start te hebben. Ik heb de repository van [the-client-layout-in-css]() geforked en heb alle stappen van de development lifecycle doornomen. 
 
 ## Ontwerpen
 In de ontwerpfase heb ik 9 schetsen gemaakt van de 9 basic layout opdrachten die wij hebben gekregen, dit was handig om overzicht te krijgen van de mogelijke oplossingen. Hieronder de 9 schetsen:
@@ -22,6 +22,16 @@ In de ontwerpfase heb ik 9 schetsen gemaakt van de 9 basic layout opdrachten die
 
 <img src="https://user-images.githubusercontent.com/112855878/194038688-8915c0dc-bd29-441a-b3f8-0ebafa7ee96e.jpg" width="24.75%">
 <img src="https://user-images.githubusercontent.com/112855878/194038700-aa99211d-b656-43c0-8893-8b591bf4fb42.jpg" width="28%">
+
+Basic Lay-out 1: 
+```
+grid-template-areas: 
+  /* naar rechts = column, naar beneden = row */
+  'header header'
+  'nav main'
+  'footer footer';
+}
+```
 
 ## Bouwen
 Ik heb gebruikt gemaakt van grid met de volgende CSS properties:
