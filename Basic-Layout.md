@@ -72,3 +72,4 @@ Linkje naar mijn lay-outs:
 [lay-outs](https://tolga1999.github.io/the-client-layout-in-css/src/)
 
 ## Testen
+Voor de testfase heb ik de repository geopend via de directe link en heb een check gedaan of alles werkt (het werkt!). Verder heb ik mijn implementatie vergeleken met mijn klasgenoten Rosa en Badr. Bij het testen viel me op dat je de opdrachten op verschillende manieren kan oplossen (meer/minder columns en meer/minder rows).
