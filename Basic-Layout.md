@@ -12,6 +12,8 @@ De 9 layouts worden op de volgende manieren opgelost:
 8. 3 columns en 2 rows
 9. 2 columns en 3 rows
 
+Tot slot ben ik begonnen bij basic layout 1 om een makkelijke start te hebben. Ik heb de repository van [the-client-layout-in-css](https://github.com/rosahoffer/the-client-layout-in-css) geforked en heb alle stappen van de development lifecycle doornomen. 
+
 ## Ontwerpen
 In de ontwerpfase heb ik 9 schetsen gemaakt van de 9 basic layout opdrachten die wij hebben gekregen, dit was handig om overzicht te krijgen van de mogelijke oplossingen. Hieronder de 9 schetsen:
 
