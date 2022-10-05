@@ -65,10 +65,10 @@ footer{
 ```
 
 ## Integreren
-Als eerste heb ik een commit en push gedaan naar Github zodat ik mijn voortgang binnen het project altijd online terug kan vinden, dit is gedaan voor elke lay-out. Ik heb de eerste 9 basic lay-outs met `grid-template-area` gemaakt. In het begin was het een beetje zoeken hoe `grid-template-area` eigenlijk werkt, na lay-out 1 ging het wel wat makkelijker, ik vind de advanced lay-outs nog steeds wel lastig. 
+Als eerste heb ik een commit en push gedaan naar Github zodat ik mijn voortgang binnen het project altijd online terug kan vinden, dit is gedaan voor elke lay-out. Ik heb de eerste 9 basic lay-outs met `grid-template-area` gemaakt. In het begin was het een beetje zoeken hoe `grid-template-area` eigenlijk werkt, na lay-out 1 ging het wel wat makkelijker, ik vind de advanced lay-outs nog steeds wel lastig (niet verder gekomen dan lay-out 2). 
 
 Linkje naar mijn lay-outs:
 
-**LINK**
+[lay-outs](https://tolga1999.github.io/the-client-layout-in-css/src/)
 
 ## Testen
