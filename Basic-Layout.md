@@ -24,6 +24,8 @@ In de ontwerpfase heb ik 9 schetsen gemaakt van de 9 basic layout opdrachten die
 <img src="https://user-images.githubusercontent.com/112855878/194038700-aa99211d-b656-43c0-8893-8b591bf4fb42.jpg" width="28%">
 
 Basic Lay-out 1: 
+
+_De layout van "Basic Lay-out 1" van boven naar beneden_
 ```
 grid-template-areas: 
   /* naar rechts = column, naar beneden = row */
@@ -31,6 +33,137 @@ grid-template-areas:
   'nav main'
   'footer footer';
 }
+```
+_2 columns en 3 rows met de volgende waardes_
+```
+grid-template-columns: 1fr 2fr;
+grid-template-rows: 0.5fr 2fr 0.25fr;
+```
+Basic Lay-out 2: 
+
+_De layout van "Basic Lay-out 2" van boven naar beneden_
+```
+grid-template-areas: 
+  /* naar rechts = column, naar beneden = row */
+  'header'
+  'nav'
+  'main'
+  'footer';
+}
+```
+_1 columns en 4 rows met de volgende waardes_
+```
+grid-template-columns: 1fr;
+grid-template-rows: 0.5fr 0.2fr 1.5fr 0.25fr;
+```
+Basic Lay-out 3: 
+
+_De layout van "Basic Lay-out 3" van boven naar beneden_
+```
+grid-template-areas: 
+  /* naar rechts = column, naar beneden = row */
+  'main main'
+  'footer footer'
+  'header nav';
+}
+```
+_2 columns en 3 rows met de volgende waardes_
+```
+grid-template-columns: 1fr 1fr;
+grid-template-rows: 1.5fr 0.5fr 0.55fr;
+```
+Basic Lay-out 4: 
+
+_De layout van "Basic Lay-out 4" van boven naar beneden_
+```
+grid-template-areas: 
+  /* naar rechts = column, naar beneden = row */
+  'main header'
+  'footer nav'
+}
+```
+_2 columns en 2 rows met de volgende waardes_
+```
+grid-template-columns: 3fr 1fr;
+grid-template-rows: 1fr 1fr;
+```
+Basic Lay-out 5: 
+
+_De layout van "Basic Lay-out 5" van boven naar beneden_
+```
+grid-template-areas: 
+  /* naar rechts = column, naar beneden = row */
+  'header header'
+  'main nav'
+  'main footer';
+}
+```
+_2 columns en 3 rows met de volgende waardes_
+```
+grid-template-columns: 1fr 1fr;
+grid-template-rows: 0.25fr 1fr 0.1fr;
+```
+Basic Lay-out 6: 
+
+_De layout van "Basic Lay-out 6" van boven naar beneden_
+```
+grid-template-areas: 
+  /* naar rechts = column, naar beneden = row */
+  'header header footer'
+  'nav main footer'
+}
+```
+_3 columns en 2 rows met de volgende waardes_
+```
+grid-template-columns: 0.75fr 2fr 1fr;
+grid-template-rows: 0.25fr 1fr;
+```
+Basic Lay-out 7: 
+
+_De layout van "Basic Lay-out 7" van boven naar beneden_
+```
+grid-template-areas: 
+  /* naar rechts = column, naar beneden = row */
+  'nav header'
+  'nav main'
+  'nav footer';
+}
+```
+_2 columns en 3 rows met de volgende waardes_
+```
+grid-template-columns: 0.3fr 0.7fr;
+grid-template-rows: 1fr 3fr 0.5fr;
+```
+Basic Lay-out 8: 
+
+_De layout van "Basic Lay-out 8" van boven naar beneden_
+```
+grid-template-areas: 
+  /* naar rechts = column, naar beneden = row */
+  'header header header'
+  'nav main footer';
+}
+```
+_3 columns en 2 rows met de volgende waardes_
+```
+grid-template-columns: 1fr 1fr 1fr;
+grid-template-rows: 0.35fr 1fr;
+```
+Basic Lay-out 9: 
+
+_De layout van "Basic Lay-out 9" van boven naar beneden_
+```
+grid-template-areas: 
+  /* naar rechts = column, naar beneden = row */
+  'header nav'
+  'main main'
+  'footer footer';
+}
+```
+_2 columns en 3 rows met de volgende waardes_
+```
+grid-template-columns: 0.5fr 1fr;
+grid-template-rows: 0.55fr 1.9fr 0.55fr;
 ```
 
 ## Bouwen
