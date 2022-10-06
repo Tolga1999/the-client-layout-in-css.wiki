@@ -16,7 +16,7 @@ De volgende advanced lay-outs worden op de volgende manieren opgelost:
 1. 3 columns en 4 rows
 2. 1 columns en 5 rows
 
-Tot slot ben ik begonnen bij basic layout 1 om een makkelijke start te hebben. Ik heb de repository van [the-client-layout-in-css]() geforked en heb alle stappen van de development lifecycle doornomen. 
+Tot slot ben ik begonnen bij basic layout 1 om een makkelijke start te hebben. Ik heb de repository van [the-client-layout-in-css](https://github.com/fdnd-task/the-client-layout-in-css) geforked en heb alle stappen van de development lifecycle doornomen. 
 
 ## Ontwerpen
 In de ontwerpfase heb ik 9 schetsen gemaakt van de 9 basic layout opdrachten die wij hebben gekregen, dit was handig om overzicht te krijgen van de mogelijke oplossingen. Hieronder de 9 schetsen:
