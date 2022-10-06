@@ -1,7 +1,7 @@
 ## Analyseren
-We hebben de opdracht gekregen om Grid te leren voor layouts + de 9 basic layouts te maken in html. Voordat ik ben begonnen met de opdracht heb ik eerst deze guide voor Grid bestudeerd: [Complete guide to grid](https://css-tricks.com/snippets/css/complete-guide-grid/), nadat ik klaar was met bestuderen ben ik begonnen met onwerpen in de ontwerpfase.
+We hebben de opdracht gekregen om Grid te leren voor layouts + de 9 basic lay-outs en 9 advanced lay-outs te maken in html. Voordat ik ben begonnen met de opdracht heb ik eerst deze guide voor Grid bestudeerd: [Complete guide to grid](https://css-tricks.com/snippets/css/complete-guide-grid/), nadat ik klaar was met bestuderen ben ik begonnen met onwerpen in de ontwerpfase.
 
-De 9 layouts worden op de volgende manieren opgelost:
+De 9 basic lay-outs worden op de volgende manieren opgelost:
 1. 2 columns en 3 rows
 2. 1 columns en 4 rows
 3. 2 columns en 3 rows
@@ -11,6 +11,10 @@ De 9 layouts worden op de volgende manieren opgelost:
 7. 2 columns en 3 rows
 8. 3 columns en 2 rows
 9. 2 columns en 3 rows
+
+de volgende advanced lay-outs worden op de volgende manieren opgelost:
+1. 2 columns en 4 rows
+2. 1 columns en 5 rows
 
 Tot slot ben ik begonnen bij basic layout 1 om een makkelijke start te hebben. Ik heb de repository van [the-client-layout-in-css]() geforked en heb alle stappen van de development lifecycle doornomen. 
 
@@ -22,6 +26,8 @@ In de ontwerpfase heb ik 9 schetsen gemaakt van de 9 basic layout opdrachten die
 
 <img src="https://user-images.githubusercontent.com/112855878/194038688-8915c0dc-bd29-441a-b3f8-0ebafa7ee96e.jpg" width="24.75%">
 <img src="https://user-images.githubusercontent.com/112855878/194038700-aa99211d-b656-43c0-8893-8b591bf4fb42.jpg" width="28%">
+<img src="https://user-images.githubusercontent.com/112855878/194348956-561fa204-8b24-45d0-88ed-a20703c7f891.jpg" width="24.75%">
+<img src="https://user-images.githubusercontent.com/112855878/194348975-4820b94d-fc6a-43d3-b199-3a6b2b37bd05.jpg" width="24.75%">
 
 Basic Lay-out 1: 
 
