@@ -13,7 +13,7 @@ De 9 basic lay-outs worden op de volgende manieren opgelost:
 9. 2 columns en 3 rows
 
 de volgende advanced lay-outs worden op de volgende manieren opgelost:
-1. 2 columns en 4 rows
+1. 3 columns en 4 rows
 2. 1 columns en 5 rows
 
 Tot slot ben ik begonnen bij basic layout 1 om een makkelijke start te hebben. Ik heb de repository van [the-client-layout-in-css]() geforked en heb alle stappen van de development lifecycle doornomen. 
@@ -170,6 +170,23 @@ _2 columns en 3 rows met de volgende waardes_
 ```
 grid-template-columns: 0.5fr 1fr;
 grid-template-rows: 0.55fr 1.9fr 0.55fr;
+```
+Advanced Lay-out 1: 
+
+_De layout van "Advanced Lay-out 1" van boven naar beneden_
+```
+grid-template-areas: 
+  /* naar rechts = column, naar beneden = row */
+  '. header header'
+  'nav nav .'
+  '. main main'
+  '. footer footer';
+}
+```
+_3 columns en 4 rows met de volgende waardes_
+```
+grid-template-columns: 1fr 3fr 2fr;
+grid-template-rows: 1fr 1fr 1fr 1fr;
 ```
 
 ## Bouwen
