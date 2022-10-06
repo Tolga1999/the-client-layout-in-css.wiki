@@ -12,7 +12,7 @@ De 9 basic lay-outs worden op de volgende manieren opgelost:
 8. 3 columns en 2 rows
 9. 2 columns en 3 rows
 
-de volgende advanced lay-outs worden op de volgende manieren opgelost:
+De volgende advanced lay-outs worden op de volgende manieren opgelost:
 1. 3 columns en 4 rows
 2. 1 columns en 5 rows
 
@@ -173,7 +173,7 @@ grid-template-rows: 0.55fr 1.9fr 0.55fr;
 ```
 Advanced Lay-out 1: 
 
-_De layout van "Advanced Lay-out 1" van boven naar beneden_
+_De layout van "Advanced Lay-out 1" van boven naar beneden, de '.' wilt zeggen dat het leeg moet blijven_
 ```
 grid-template-areas: 
   /* naar rechts = column, naar beneden = row */
@@ -187,6 +187,38 @@ _3 columns en 4 rows met de volgende waardes_
 ```
 grid-template-columns: 1fr 3fr 2fr;
 grid-template-rows: 1fr 1fr 1fr 1fr;
+```
+Advanced Lay-out 2: 
+
+_De layout van "Advanced Lay-out 2" van boven naar beneden, de '.' wilt zeggen dat het leeg moet blijven_
+```
+grid-template-areas: 
+  /* naar rechts = column, naar beneden = row */
+  '.'
+  'header'
+  'nav'
+  'main'
+  'footer';
+}
+```
+_1 columns en 5 rows met de volgende waardes_
+```
+grid-template-columns: 1fr;
+grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
+```
+_`<nav>` is stacked bovenop `<header>` met z-index, verder wordt er `transform: rotate(30deg)` en `transform: rotate(330deg)` gebruikt voor de rotation_
+```
+nav{
+  grid-area: header;
+  z-index: 1;
+  transform: rotate(30deg);
+}
+```
+```
+header{
+  grid-area: header;
+  transform: rotate(330deg);
+}
 ```
 
 ## Bouwen
